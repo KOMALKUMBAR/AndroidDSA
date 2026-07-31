@@ -9,6 +9,7 @@ class ContainsDuplicate {
             {
                 return  true
             }
+            set.add(num)
 
         }
         return false
@@ -18,7 +19,7 @@ class ContainsDuplicate {
 }
 fun main() {
    val containsDuplicate =ContainsDuplicate()
-    val nums = intArrayOf(1, 2, 3, 3)
+    val nums = intArrayOf(1, 2, 3, 4,4)
     val result = containsDuplicate.hasDuplicate(nums)
     println(result)
 }
